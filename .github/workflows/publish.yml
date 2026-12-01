@@ -17,7 +17,7 @@ jobs:
     permissions:
       id-token: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # Sets up the OIDC token pub.dev accepts in place of a stored one.
       - uses: dart-lang/setup-dart@v1
       - uses: subosito/flutter-action@v2
